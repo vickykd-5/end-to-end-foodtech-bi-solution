@@ -117,8 +117,7 @@ By providing clear visibility into operational data, this dashboard helps stakeh
 1.  **Prerequisites:** Install the latest desktop version of [Microsoft Power BI Desktop](https://powerbi.microsoft.com/).
 2.  **Clone the Repository:**
     git clone [https://github.com/yourusername/food-delivery-analytics-powerbi.git](https://github.com/yourusername/food-delivery-analytics-powerbi.git)
-    ```
-3.  **Launch:** Navigate to the project directory and open `Dashboard.pbix`.
+3.  **Launch:** Navigate to the project directory and open `Zomato_Analysis_Dashboard.pbix`.
 4.  **Data Refresh:** Ensure the underlying CSV files are located in the mapped source directory, or update the file paths within the Power Query Power BI interface to point to your local storage paths.
 
 ---
