@@ -1,0 +1,56 @@
+===============================================================================
+POWER BI DAX MEASURES CODEBASE DOCUMENTATION
+===============================================================================
+Project Domain: Food Delivery & Restaurant Marketplace Analytics
+===============================================================================
+
+-------------------------------------------------------------------------------
+1. MEASURE: Total Gross Revenue
+-------------------------------------------------------------------------------
+Description: 
+Calculates the total platform gross dollar amount generated from customer 
+orders by summing the sales figures in the core fact table.
+
+DAX Code:
+Total Revenue = 
+SUM(orders[sales_amount])
+
+Professional Explanation:
+This metric serves as the financial anchor for the dashboard. It provides 
+executive leadership with a clear view of total platform sales before 
+deducting operational costs. It automatically updates based on any active 
+filters, such as geographic region, user demographics, or restaurant categories.
+
+-------------------------------------------------------------------------------
+2. MEASURE: Total Order Volume
+-------------------------------------------------------------------------------
+Description: 
+Counts the total number of transactional records within the system to track 
+fulfillment velocity.
+
+DAX Code:
+Total Orders = 
+COUNTROWS(orders)
+
+Professional Explanation:
+This operational metric tracks order volume over time, helping team leaders 
+monitor supply chain activity. It helps identify seasonal demand patterns, 
+peak ordering times, and platform adoption across new markets.
+
+-------------------------------------------------------------------------------
+3. MEASURE: Average Order Value (AOV)
+-------------------------------------------------------------------------------
+Description: 
+Calculates the average dollar amount spent per transaction on the platform.
+
+DAX Code:
+Average Order Value = 
+DIVIDE([Total Revenue], [Total Orders], 0)
+
+Professional Explanation:
+AOV is a critical KPI for understanding customer purchasing habits. By using 
+the DAX DIVIDE function, the calculation handles potential divide-by-zero 
+errors gracefully, returning a 0 value instead of a system failure if a 
+filtered segment contains no orders. This metric helps marketing teams evaluate 
+the impact of bundle promotions and minimum order value thresholds.
+===============================================================================
