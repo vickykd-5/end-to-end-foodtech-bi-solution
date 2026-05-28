@@ -40,7 +40,7 @@ This production-grade Business Intelligence solution transforms raw operational 
 ![Executive Overview Dasboard](Screenshots/overview_dashboard.JPG)
 
 ### User Performance Dashboard
-![User Performance Dasboard](Screenshots/user_performance__dashboard.JPG)
+![User Performance Dasboard](Screenshots/user_performance_dashboard.JPG)
 
 ### City Performance Dashboard
 ![City Performance Dasboard](Screenshots/city_performance_dashboard.JPG)
