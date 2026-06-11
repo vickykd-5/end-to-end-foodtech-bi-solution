@@ -128,8 +128,8 @@ By providing clear visibility into operational data, this dashboard helps stakeh
 
 📧 Email: vivekkdeore001@gmail.com
 
-🔗 LinkedIn: https://linkedin.com/in/your-profile
+🔗 LinkedIn: https://linkedin.com/in/vivekkdeore
 
-🔗 GitHub: https://github.com/yourusername
+🔗 GitHub: https://github.com/vickykd-5
 
 `#powerbi` `#dataanalytics` `#businessintelligence` `#datavisualization` `#dax` `#powerquery` `#etl` `#dashboards` `#analytics` `#datamodeling`
